@@ -14,3 +14,7 @@ Schema: https://developers.openai.com/commerce/specs/file-upload/products (Stabl
 - Confirm digital publication eligibility with OpenAI before enabling search.
 - Checkout and ads remain disabled. Search is disabled in this draft.
 - The root product-feed.csv is a draft until verified; configure a publicly reachable HTTPS host only after review.
+
+## Deferred publication
+
+MB-001 — The Measure of Being is excluded from the active CSV until its updated edition and verified storefront URL are ready. Retain images/measure-of-being.jpg and reserve MB-001 for future use.
