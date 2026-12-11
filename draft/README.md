@@ -1,0 +1,14 @@
+# LUCID Methods product feed draft
+
+Not ready for submission. Keep private until verified.
+
+Schema: https://developers.openai.com/commerce/specs/file-upload/products (Stable).
+
+- Add verified public JPEG/PNG product image URLs for all four rows.
+- Confirm current prices and availability on each storefront.
+- Confirm target countries configured in Business Hub and Singapore store country.
+- Verify return policy URL for The Measure of Being and LUCID products.
+- Confirm seller and brand attribution for The Measure of Being.
+- Confirm digital publication eligibility with OpenAI before enabling search.
+- Checkout and ads remain disabled. Search is disabled in this draft.
+- Publish a validated copy as product-feed.csv only after verification; configure a publicly reachable HTTPS host.
